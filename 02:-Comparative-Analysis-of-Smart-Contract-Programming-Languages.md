@@ -5,9 +5,9 @@ The objective of this comparative analysis is to assess the evolving standard in
 
 For this analysis we will explore against Solidity, the latest in feature development, functionality standards, and evolving complexity in smart contract programming languages. 
 
-### Ethereum Network Languages
+### Architecture Overview 
 
-#### HL Overview
+#### I. Ethereum Network Languages
 
 | Language      | Turing Complete | Loops | Type Description | Paradigm | Active |
 | ----------- | ----------- | ------ | ----------- | ------ | ----------- |
@@ -19,42 +19,20 @@ For this analysis we will explore against Solidity, the latest in feature develo
 | Bamboo      | Yes       | Yes | Static       | Object-Oriented | No       |
 | Mandala   | No        | Limited | Static       | Object-Oriented | Yes       |
 
-#### Functionality Overview
+#### II. Blockchain Agnostic Languages
 
-| Syntax      | Description | Syntax | Description | Syntax | Description |
+| Language      | Turing Complete | Loops | Type Description | Paradigm | Active |
 | ----------- | ----------- | ------ | ----------- | ------ | ----------- |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Paragraph   | Text        | Header | Title       | Header | Title       |
+| Obsidian      | No       | No | Dynamic       | Object-Oriented | Yes       |
+| Flint      | Yes       | Yes | Static       | Object-Oriented | No       |
+| LLL      | Yes       | Yes | Static       | Functional | No       |
+| Bamboo      | Yes       | Yes | Static       | Object-Oriented | No       |
+| Mandala   | No        | Limited | Static       | Object-Oriented | Yes       |
 
 
-#### Devtool Integration Overview
+### Tools & Libraries
 
-| Syntax      | Description | Syntax | Description | Syntax | Description |
-| ----------- | ----------- | ------ | ----------- | ------ | ----------- |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Paragraph   | Text        | Header | Title       | Header | Title       |
+### VM Implementations
 
 
-### Blockchain Agnostic Languages
 
-| Syntax      | Description | Syntax | Description | Syntax | Description |
-| ----------- | ----------- | ------ | ----------- | ------ | ----------- |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Header      | Title       | Header | Title       | Header | Title       |
-| Paragraph   | Text        | Header | Title       | Header | Title       |
-
-### 
