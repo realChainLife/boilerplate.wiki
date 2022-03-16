@@ -13,7 +13,6 @@ For this analysis we will explore against Solidity, the latest in feature develo
 | ----------- | ----------- | ------ | ----------- | ------ | ----------- |
 | Solidity      | Yes       | Yes | Static       | Object-Oriented | Yes       |
 | Vyper      | No       | Limited | Dynamic       | Object-Oriented | Yes       |
-| Obsidian      | No       | No | Dynamic       | Object-Oriented | Yes       |
 | Flint      | Yes       | Yes | Static       | Object-Oriented | No       |
 | LLL      | Yes       | Yes | Static       | Functional | No       |
 | Bamboo      | Yes       | Yes | Static       | Object-Oriented | No       |
@@ -23,11 +22,9 @@ For this analysis we will explore against Solidity, the latest in feature develo
 
 | Language      | Turing Complete | Loops | Type Description | Paradigm | Active |
 | ----------- | ----------- | ------ | ----------- | ------ | ----------- |
-| Obsidian      | No       | No | Dynamic       | Object-Oriented | Yes       |
-| Flint      | Yes       | Yes | Static       | Object-Oriented | No       |
-| LLL      | Yes       | Yes | Static       | Functional | No       |
-| Bamboo      | Yes       | Yes | Static       | Object-Oriented | No       |
-| Mandala   | No        | Limited | Static       | Object-Oriented | Yes       |
+| [Obsidian](https://www.cs.cmu.edu/~aldrich/papers/contracts-WETSEB2019.pdf)      | No       | No | Dynamic       | Object-Oriented | Yes       |
+| [Reach](https://docs.reach.sh/rsh/)      | Yes       | Yes | Static       | Object-Oriented | Yes       |
+
 
 
 ### Tools & Libraries
