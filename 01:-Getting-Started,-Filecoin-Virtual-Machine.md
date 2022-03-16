@@ -16,6 +16,13 @@ The base feature requirements for the FVM as detailed on this [introduction](htt
 * Must support synchronous calls, and should eventually support asynchronous calls.
 * Must be simple, approachable, and enjoyable to program for.
 
+## Specification Overview
+
+The FVM is s a WASM-based polyglot execution environment for IPLD data. It is designed to support native Filecoin actors written in languages that compile to WASM, as well as smart contracts written for foreign runtimes including the Ethereum Virtual Machine (EVM), Secure EcmaScript (SES), and eBPF environments.
+
+* **Reference Implementation:** The [reference FVM](https://github.com/filecoin-project/ref-fvm) and SDK are written in Rust. Comunity grants available for other implementations development. 
+* **EVM Compatibility:** FVM supports contracts written in Solidity, Vyper, and Yul. Developer tooling availability for developers include Remix, Truffle, Hardhat, OpenZeppelin SDK and more. FVM will also support multiple foreign runtimes. 
+
 ## Use Cases Exploration
 
 FVM actors will enable development of solutions across multiple vertical like consumer storage, developer tools, and decentralized computation.
