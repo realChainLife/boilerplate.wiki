@@ -17,3 +17,24 @@ The base feature requirements for the FVM as detailed on this [introduction](htt
 * Must be simple, approachable, and enjoyable to program for.
 
 ## Use Cases Exploration
+
+FVM actors will enable development of solutions across multiple vertical like consumer storage, developer tools, and decentralized computation.
+
+* **Consumer Solutions:** This will include sector based services like insurance protocols, storage derivatives, perpetual storage, and new storage market primitives. 
+* **Developer Tools:** The use of programmable actors will enable development of L2 networks, workers replications, staking protocols, repair workers and more. 
+* **Decentralized Computation:** With FVM actors compute for distributed data will be pushed to the edges and coordinating its execution will be a new to distribute data at lower costs, higher availability and geographical distribution. 
+
+## 2022 Roadmap
+
+### Milestone 0: Launching Lotus canaries with FVM support (Jan 2022)
+The reference FVM implementation will be integrated into a fork of Lotus (the Filecoin reference client). A fleet of canary nodes will be launched on mainnet, running WASM-compiled built-in actors on the FVM. The canaries will be monitored for consensus faults and to gather telemetry. This milestone is a testing milestone that's critical to collect raw execution data to feed into the overhaul of the gas model, in preparation for user-programmability. It implies no network upgrade.
+
+### Milestone 1: Introduction of non-programmable WASM-based FVM (Mar 2022)
+Mainnet will atomically switch from the current built-in VMs to the WASM-based reference FVM. A new gas model will be activated that accounts for actual WASM execution costs. Only built-in actors will be supported at this time. This milestone requires a network upgrade.
+
+### Milestone 2: Ability to deploy user actors and EVM contracts to mainnet (Jun 2022)
+The FVM will become user-programmable for the first time. Developers will be able to deploy custom code to the Filecoin mainnet through native actors and EVM contracts. SDKs, tutorials, and other developer materials will be generally available. This milestone requires a network upgrade.
+
+### Milestone 3+: Incremental protocol refactors to enhance programmability (2022)
+A series of incremental protocol upgrades to move system functionality from privileged space to user space. The result will be a lighter and less opinionated base Filecoin protocol, where storage markets, deal-making, incentives, etc. are extensible, modular, and highly customizable through user-deployed actors. Enhanced programmability features such as user-provided cron, async call patterns, and more will start to be developed at this stage.
+
